@@ -1,0 +1,29 @@
+{
+  "name": "internal-search-engine",
+  "version": "1.0.0",
+  "description": "Un moteur de recherche interne personnalisé pour site web",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "search",
+    "engine",
+    "mongodb",
+    "express"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.18.2",
+    "levenshtein": "^1.0.5",
+    "mongoose": "^7.0.0",
+    "natural": "^6.7.0"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.20"
+  }
+}
